@@ -1,0 +1,57 @@
+AGENTS.md
+# Logs
+*.log
+logs
+yarn-error.log*
+npm-debug.log*
+yarn-debug.log*
+lerna-debug.log*
+
+# Runtime data
+*.pid
+*.pid.lock
+pids
+*.seed
+
+# Dependency directories
+jspm_packages/
+node_modules/
+
+# Build outputs
+build/Release
+dist
+.next
+out
+
+# Caches
+.cache
+.nyc_output
+.rpt2_cache/
+.rts2_cache_es/
+.rts2_cache_umd/
+.rts2_cache_cjs/
+.eslintcache
+.node_repl_history
+
+# Misc
+*.tgz
+.yarn-integrity
+.lock-wscript
+lib-cov
+coverage
+*.lcov
+
+# Env files
+.env
+.env.test
+
+# Tooling dirs
+.grunt
+bower_components
+.serverless/
+.fusebox/
+.dynamodb/
+.tern-port
+
+# Project data
+data/links.json
