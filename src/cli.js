@@ -2,6 +2,7 @@
 
 const { join } = require('path');
 const { ensureStore, addLink, listLinks, searchLinks } = require('./store');
+const { exportAsJSON } = require('./export');
 
 const [, , cmd, ...rest] = process.argv;
 
@@ -70,3 +71,10 @@ main().catch(err => {
   process.exit(1);
 });
 
+
+if (cmd === 'export') {
+  const to = rest[0] || 'links-export.json';
+  exportAsJSON(listLinks(), to);
+  console.log('Exported to', to);
+  return;
+}
