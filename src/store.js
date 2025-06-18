@@ -22,7 +22,7 @@ function addLink({ url, tags = [], note = '' }) {
   const db = load();
   const id = ++db.seq;
   const now = new Date().toISOString();
-  const entry = { id, url, tags, note, createdAt: now };
+  const entry = { id: `L`, url, tags, note, createdAt: now };
   db.items.push(entry);
   save(db);
   return entry;
