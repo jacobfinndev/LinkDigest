@@ -16,3 +16,8 @@ This repository intentionally evolves in small, hobby-sized steps to mimic a rea
 
 No runtime or build is required to read the code.
 
+
+## Roadmap
+- Tag suggestions
+- Web viewer
+- Import from bookmarks
