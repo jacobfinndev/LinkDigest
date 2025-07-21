@@ -55,3 +55,6 @@ bower_components
 
 # Project data
 data/links.json
+
+# scratch
+.scratch/
