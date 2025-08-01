@@ -10,6 +10,9 @@ function printHelp() {
   console.log(`LinkDigest CLI
 
 Usage:
+  linkdigest export [out.json]
+
+Usage:
   linkdigest add <url> [--tags=a,b] [--note="..."]
   linkdigest list
   linkdigest search <query>
