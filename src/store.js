@@ -11,7 +11,7 @@ function ensureStore() {
 
 function load() {
   const raw = readFileSync(STORE_PATH, 'utf8');
-  return JSON.parse(raw);
+  try { return JSON.parse(raw); } catch (e) { return { seq: 0, items: [] }; }
 }
 
 function save(db) {
