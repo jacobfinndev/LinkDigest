@@ -21,3 +21,5 @@ No runtime or build is required to read the code.
 - Tag suggestions
 - Web viewer
 - Import from bookmarks
+
+Requires Node.js (for the CLI helper).
